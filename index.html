@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umar Farooq — A Story Written in Time</title>
+    <!-- Google Fonts for Luxury Editorial Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS with custom configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              burgundy: {
+                deep: '#250710',
+                wine: '#430C1D',
+                cherry: '#5A102A',
+                DEFAULT: '#430C1D'
+              },
+              champagne: {
+                gold: '#D7B77B',
+                soft: '#E9D6AE',
+                DEFAULT: '#D7B77B'
+              },
+              ivory: {
+                light: '#FFFDF9',
+                DEFAULT: '#F4EEE5',
+                marble: '#E7DCCE'
+              },
+              rose: {
+                muted: '#B88991'
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Playfair Display', 'Georgia', 'serif'],
+              cinzel: ['"Cinzel"', 'serif'],
+              sans: ['"Montserrat"', 'sans-serif'],
+              script: ['"Great Vibes"', 'cursive']
+            },
+            boxShadow: {
+              'glass-sm': '0 8px 32px 0 rgba(37, 7, 16, 0.37)',
+              'glass-gold': '0 8px 32px 0 rgba(215, 183, 123, 0.25)',
+              'glass-glow': '0 0 50px -10px rgba(215, 183, 123, 0.3)'
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#250710] text-[#F4EEE5] selection:bg-[#D7B77B]/30 selection:text-[#FFFDF9] overflow-x-hidden antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
